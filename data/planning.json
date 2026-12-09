@@ -77,7 +77,7 @@
       "title": "2027 (gennaio-marzo): l'ondata più grande",
       "rows": [
         ["1 gen 2027","Germania","E-fattura B2B","Emissione obbligatoria per fatturato > 800.000 €","Confermato"],
-        ["1 gen 2027","Slovacchia","E-fattura B2B","Emissione e ricezione via Peppol, modello a 5 angoli","Confermato"],
+        ["1 gen 2027","Slovacchia","E-fattura B2B","Emissione e ricezione via Peppol, modello a 5 angoli; senza sanzioni fino al 30/6/2027","Confermato"],
         ["1 gen 2027","Norvegia","E-fattura B2B","Emissione in EHF via Peppol","Confermato"],
         ["1 gen 2027","Emirati","E-fattura + e-reporting","Avvio per ricavi ≥ 50 mln AED","Confermato"],
         ["1 gen 2027","Croazia","E-fattura B2B","Estensione a tutte le imprese","Confermato"],
@@ -178,6 +178,6 @@
       { "when": "6 mesi prima", "what": "Integrazione con il gestionale, anagrafiche e test con le controparti" },
       { "when": "3 mesi prima", "what": "Avvio pilota, monitoraggio degli scarti e conservazione a norma" }
     ],
-    "note": "Per le scadenze di gennaio 2027 (Germania, Slovacchia, Norvegia, Emirati) mancano poco più di due mesi: sono le priorità immediate. Chi parte ora deve puntare a settembre-ottobre 2027 (Francia, Spagna, Oman)."
+    "note": "Per le scadenze di gennaio 2027 (Germania, Slovacchia, Norvegia, Emirati) mancano poche settimane: sono le priorità immediate. Chi parte ora deve puntare a settembre-ottobre 2027 (Francia, Spagna, Oman)."
   }
 }
