@@ -25,13 +25,13 @@
     "end": "2030-12",
     "today": "2026-10",
     "rows": [
-      { "c": "Belgio", "e": [["2026-01","B","C"],["2028-01","R","P"]] },
+      { "c": "Belgio", "e": [["2026-01","B","C"],["2028-01","R","C"]] },
       { "c": "Croazia", "e": [["2026-01","B","C"],["2026-01","R","C"],["2027-01","B","C"]] },
       { "c": "Polonia", "e": [["2026-02","B","C"],["2026-04","B","C"],["2027-01","B","C"]] },
       { "c": "Grecia", "e": [["2026-03","B","C"],["2026-11","B","C"],["2027-02","B","C"]] },
       { "c": "Egitto", "e": [["2026-03","R","C"]] },
       { "c": "Israele", "e": [["2026-06","R","C"]] },
-      { "c": "Arabia Saudita", "e": [["2026-06","R","C"],["2027-02","R","P"]] },
+      { "c": "Arabia Saudita", "e": [["2026-06","R","C"],["2027-02","R","C"]] },
       { "c": "Francia", "e": [["2026-09","B","C"],["2026-09","R","C"],["2027-09","B","C"],["2027-09","R","C"]] },
       { "c": "Malesia", "e": [["2026-09","B","C"]] },
       { "c": "Emirati Arabi Uniti", "e": [["2026-10","B","C"],["2027-01","B","C"],["2027-07","B","C"],["2027-10","B","C"]] },
@@ -50,7 +50,7 @@
       { "c": "Lussemburgo", "e": [["2028-01","B","P"],["2028-07","B","P"],["2029-01","B","P"]] },
       { "c": "Irlanda", "e": [["2028-11","B","P"],["2028-11","R","P"],["2029-11","B","P"]] },
       { "c": "Regno Unito", "e": [["2029-04","B","P"]] },
-      { "c": "Paesi Bassi", "e": [["2030-01","B","P"]] },
+      { "c": "Paesi Bassi", "e": [["2030-07","B","P"]] },
       { "c": "Repubblica Ceca", "e": [["2030-07","B","C"],["2030-07","R","C"]] },
       { "c": "Stati UE (ViDA)", "e": [["2030-07","B","C"],["2030-07","R","C"]] }
     ]
@@ -85,7 +85,7 @@
         ["1 gen 2027","San Marino","E-fattura B2B","Avvio dell'obbligo","Confermato"],
         ["1 gen 2027","Danimarca","SAF-T","SAF-T 2.1 nei sistemi contabili registrati","Confermato"],
         ["1 gen 2027","Ungheria","Dichiarazioni digitali","eÁFA obbligatorio (proposta: passaggio graduale 2027-2028)","Confermato"],
-        ["1 feb 2027","Arabia Saudita","Clearance","Ondata 25: ricavi > 187.500 SAR","Da verificare"],
+        ["1 feb 2027","Arabia Saudita","Clearance","Ondata 25: ricavi > 187.500 SAR (anni 2022-2025)","Confermato"],
         ["1 feb 2027","Grecia","E-fattura B2B","Solo provider accreditati o app AADE","Confermato"],
         ["1 mar 2027","Danimarca","E-fattura B2B","Iscrizione d'ufficio a NemHandel, con opt-out","Confermato"]
       ]
@@ -107,7 +107,7 @@
       "rows": [
         ["1 gen 2028","Germania","E-fattura B2B","Emissione per tutte le imprese","Confermato"],
         ["1 gen 2028","Slovenia","E-fattura B2B","Obbligo per tutte le imprese (legge ZIERDED)","Confermato"],
-        ["1 gen 2028","Belgio","E-reporting","Reporting quasi in tempo reale via Peppol","Bozza"],
+        ["1 gen 2028","Belgio","E-reporting","Reporting via Peppol entro 5 giorni (legge approvata il 3/12/2026)","Confermato"],
         ["1 gen 2028","Lussemburgo","E-fattura B2B","Ricezione per tutte le imprese","Bozza"],
         ["1 gen 2028","Bulgaria","E-fattura B2B","Obbligo per operazioni nazionali B2B e B2G","Bozza"],
         ["1 gen 2028","Ungheria","Dichiarazioni digitali","eÁFA per le PMI (se approvata la transizione)","Proposta"],
@@ -128,7 +128,7 @@
         ["metà 2029","Danimarca","E-fattura","Dismissione di OIOUBL e Peppol BIS","Pianificato"],
         ["nov 2029","Irlanda","E-fattura + e-reporting","Imprese con cessioni intra-UE a IVA zero","Disegno di legge"],
         ["1 gen 2030","Norvegia","E-fattura B2B","Ricezione obbligatoria e contabilità digitale","Confermato"],
-        ["1 gen 2030","Paesi Bassi","E-fattura B2B","Obbligo domestico via Peppol","Proposta"],
+        ["1 lug 2030","Paesi Bassi","E-fattura B2B","Obbligo domestico e intra-UE (disegno di legge in consultazione)","Proposta"],
         ["1 lug 2030","Repubblica Ceca","E-fattura + e-reporting","Nessun obbligo nazionale annunciato: si applica solo ViDA per il B2B intra-UE (resta la comunicazione mensile IVA Kontrolní hlášení)","Confermato"],
         ["1 lug 2030","Stati UE","E-fattura + e-reporting","ViDA: e-fattura e reporting digitale per il B2B intra-UE","Confermato"]
       ]
@@ -165,9 +165,9 @@
     "right": [
       "Spagna: VERI*FACTU al 6 ottobre 2028 (RDL 43/2026, in attesa di convalida)",
       "Polonia: sanzioni KSeF al 2028 (in attesa di firma) · Portogallo: PDF al 2028 approvato",
-      "Ungheria: eÁFA graduale · Belgio: e-reporting 2028",
+      "Ungheria: eÁFA graduale · Paesi Bassi: legge in consultazione",
       "Lussemburgo, Bulgaria, Irlanda: testi in iter",
-      "Regno Unito 2029, Paesi Bassi 2030 · Arabia Saudita ondata 25 da verificare"
+      "Regno Unito 2029, Paesi Bassi luglio 2030"
     ]
   },
   "next": {
