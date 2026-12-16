@@ -443,10 +443,10 @@
     "b2c_url": "",
     "ereporting_status": "Obbligatorio (KIBO real-time - integrato nell'emissione della fattura)",
     "ereporting_since": "1 luglio 2018",
-    "ereporting_platform": "NAV Online Szamla (KIBO real-time) + eÁFA (dichiarazione IVA digitale dal 1 gennaio 2027)",
-    "ereporting_scope": "Tutti i dati di ogni fattura IVA: trasmissione real-time entro 5 secondi dall'emissione (KIBO); dichiarazioni IVA periodiche tramite eÁFA (web o M2M) dal 2027",
+    "ereporting_platform": "NAV Online Szamla (KIBO real-time) + eÁFA (dichiarazione IVA digitale: dal 1 luglio 2027 per i maggiori contribuenti, dal 1 gennaio 2028 per tutti)",
+    "ereporting_scope": "Tutti i dati di ogni fattura IVA: trasmissione real-time entro 5 secondi dall'emissione (KIBO); dichiarazioni IVA periodiche tramite eÁFA (web o M2M) da luglio 2027 / gennaio 2028",
     "ereporting_frequency": "Real-time (entro 5 secondi dall'emissione)",
-    "ereporting_notes": "Il sistema ungherese si articola in due livelli: (1) KIBO / NAV Online Szamla — segnalazione real-time di ogni fattura IVA entro 5 secondi dall'emissione, attivo dal 2018; (2) eÁFA (eVAT) — nuovo sistema digitale per la presentazione delle dichiarazioni IVA, obbligatorio dal 1° gennaio 2027 in sostituzione dei moduli ÁNYK. eÁFA offre due canali: portale web NAV (per PMI con volumi ridotti) e connessione M2M via API (per aziende strutturate e sistemi ERP). L'interfaccia M2M eÁFA è alla versione 2.0 XSD, in produzione dal 3 agosto 2026. I fogli M (M-Sheet) sono aboliti dal 2027. Il NAV utilizza i dati KIBO per precompilare automaticamente le dichiarazioni IVA in eÁFA. Proposta ottobre 2026: il NAV valuta una transizione graduale, con eAFA obbligatorio per le imprese piu' grandi nel corso del 2027 e per la maggior parte dei contribuenti, PMI comprese, dal 1 gennaio 2028; ANYK resterebbe disponibile per tutto il 2027. Non ancora definitivo: fino a decisione ufficiale vale il 1 gennaio 2027.",
+    "ereporting_notes": "Il sistema ungherese si articola in due livelli: (1) KIBO / NAV Online Szamla — segnalazione real-time di ogni fattura IVA entro 5 secondi dall'emissione, attivo dal 2018; (2) eÁFA (eVAT) — nuovo sistema digitale per la presentazione delle dichiarazioni IVA, obbligatorio in modo graduale in sostituzione dei moduli ÁNYK: dal 1° luglio 2027 per i maggiori contribuenti e dal 1° gennaio 2028 per tutti gli altri, con poche eccezioni (legge LXXX del 2026, approvata dal Parlamento a novembre 2026; la NAV comunica entro il 15 dicembre 2026 ai contribuenti interessati il loro inserimento nella prima fase). eÁFA offre due canali: portale web NAV (per PMI con volumi ridotti) e connessione M2M via API (per aziende strutturate e sistemi ERP). L'interfaccia M2M eÁFA è alla versione 2.0 XSD, in produzione dal 3 agosto 2026. I fogli M (M-Sheet) sono aboliti dal 2027. Il NAV utilizza i dati KIBO per precompilare automaticamente le dichiarazioni IVA in eÁFA. Proposta ottobre 2026: il NAV valuta una transizione graduale, con eAFA obbligatorio per le imprese piu' grandi nel corso del 2027 e per la maggior parte dei contribuenti, PMI comprese, dal 1 gennaio 2028; ANYK resterebbe disponibile per tutto il 2027. Non ancora definitivo: fino a decisione ufficiale vale il 1 gennaio 2027.",
     "ereporting_url": "https://nav.gov.hu/ado/eafa",
     "archiving_mandatory": "Si",
     "archiving_retention": "5 anni",
@@ -454,7 +454,7 @@
     "archiving_platform": "NAV Online Szamla (archivio dati) + interno",
     "archiving_notes": "Il NAV archivia i dati KIBO trasmessi. Le aziende devono conservare le proprie fatture per 5 anni.",
     "archiving_url": "https://onlineszamla.nav.gov.hu/",
-    "last_update": "27 ottobre 2026"
+    "last_update": "15 dicembre 2026"
   },
   {
     "name": "Taiwan",
