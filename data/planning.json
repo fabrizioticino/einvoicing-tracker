@@ -41,7 +41,7 @@
       { "c": "Norvegia", "e": [["2027-01","B","C"],["2030-01","B","C"]] },
       { "c": "San Marino", "e": [["2027-01","B","C"]] },
       { "c": "Danimarca", "e": [["2027-01","S","C"],["2027-03","B","C"],["2028-07","B","C"],["2029-07","B","C"]] },
-      { "c": "Ungheria", "e": [["2027-01","S","C"],["2028-01","S","P"]] },
+      { "c": "Ungheria", "e": [["2027-07","S","C"],["2028-01","S","C"]] },
       { "c": "Portogallo", "e": [["2028-01","B","C"],["2029-06","S","C"]] },
       { "c": "Spagna", "e": [["2027-10","B","C"],["2028-10","B","C"],["2028-10","R","C"]] },
       { "c": "Oman", "e": [["2027-04","B","C"],["2027-10","B","C"]] },
@@ -84,7 +84,6 @@
         ["1 gen 2027","Polonia","E-fattura B2B","KSeF per le microimprese; sanzioni rinviate al 2028 (legge approvata, manca firma del Presidente)","Confermato"],
         ["1 gen 2027","San Marino","E-fattura B2B","Avvio dell'obbligo","Confermato"],
         ["1 gen 2027","Danimarca","SAF-T","SAF-T 2.1 nei sistemi contabili registrati","Confermato"],
-        ["1 gen 2027","Ungheria","Dichiarazioni digitali","eÁFA obbligatorio (proposta: passaggio graduale 2027-2028)","Confermato"],
         ["1 feb 2027","Arabia Saudita","Clearance","Ondata 25: ricavi > 187.500 SAR (anni 2022-2025)","Confermato"],
         ["1 feb 2027","Grecia","E-fattura B2B","Solo provider accreditati o app AADE","Confermato"],
         ["1 mar 2027","Danimarca","E-fattura B2B","Iscrizione d'ufficio a NemHandel, con opt-out","Confermato"]
@@ -95,6 +94,7 @@
       "rows": [
         ["1 apr 2027","Oman","E-fattura B2B","Fase 1: forniture annue > 5 mln OMR","Confermato"],
         ["1 lug 2027","Emirati","E-fattura + e-reporting","Tutte le altre imprese","Confermato"],
+        ["1 lug 2027","Ungheria","Dichiarazioni digitali","eÁFA obbligatorio per i maggiori contribuenti (legge LXXX/2026)","Confermato"],
         ["1 set 2027","Francia","E-fattura + e-reporting","Emissione per PMI e microimprese","Confermato"],
         ["1 ott 2027","Oman","E-fattura B2B","Fase 2: tutti gli altri soggetti IVA","Confermato"],
         ["1 ott 2027","Emirati","E-fattura","Enti pubblici","Confermato"],
@@ -110,7 +110,7 @@
         ["1 gen 2028","Belgio","E-reporting","Reporting via Peppol entro 5 giorni (legge approvata il 3/12/2026)","Confermato"],
         ["1 gen 2028","Lussemburgo","E-fattura B2B","Ricezione per tutte le imprese","Bozza"],
         ["1 gen 2028","Bulgaria","E-fattura B2B","Obbligo per operazioni nazionali B2B e B2G","Bozza"],
-        ["1 gen 2028","Ungheria","Dichiarazioni digitali","eÁFA per le PMI (se approvata la transizione)","Proposta"],
+        ["1 gen 2028","Ungheria","Dichiarazioni digitali","eÁFA obbligatorio per tutti gli altri contribuenti","Confermato"],
         ["1 gen 2028","Portogallo","E-fattura","Firma qualificata sui PDF (bilancio 2027 approvato il 24/11)","Confermato"],
         ["1 lug 2028","Lussemburgo","E-fattura B2B","Emissione per grandi e medie imprese","Bozza"],
         ["metà 2028","Danimarca","E-fattura","Avvio della specifica Peppol unica","Pianificato"],
@@ -159,13 +159,13 @@
       "Francia settembre 2027 per PMI e microimprese",
       "Emirati e Oman 2027",
       "Spagna e-fattura B2B ottobre 2027 e 2028",
-      "Slovenia 2028, ViDA 1° luglio 2030"
+      "Ungheria eÁFA luglio 2027 e 2028, Slovenia 2028, ViDA 1° luglio 2030"
     ],
     "right_title": "Proposte, bozze e annunci",
     "right": [
       "Spagna: VERI*FACTU al 6 ottobre 2028 (RDL 43/2026, in attesa di convalida)",
       "Polonia: sanzioni KSeF al 2028 (in attesa di firma) · Portogallo: PDF al 2028 approvato",
-      "Ungheria: eÁFA graduale · Paesi Bassi: legge in consultazione",
+      "Paesi Bassi: legge in consultazione",
       "Lussemburgo, Bulgaria, Irlanda: testi in iter",
       "Regno Unito 2029, Paesi Bassi luglio 2030"
     ]
