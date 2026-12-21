@@ -1091,5 +1091,37 @@
     "new_last_update": "11 dicembre 2026",
     "url": "https://www.theinvoicinghub.com/einvoicing-compliance-belgium/",
     "detected_at": "2026-12-14T23:45:07.096506+00:00"
+  },
+  {
+    "country": "Germany",
+    "name_it": "Germania",
+    "previous_last_update": "16 dicembre 2026",
+    "new_last_update": "4 ottobre 2026",
+    "url": "https://www.theinvoicinghub.com/einvoicing-compliance-germany/",
+    "detected_at": "2026-12-21T13:42:17.094303+00:00"
+  },
+  {
+    "country": "France",
+    "name_it": "Francia",
+    "previous_last_update": "16 dicembre 2026",
+    "new_last_update": "9 ottobre 2026",
+    "url": "https://www.theinvoicinghub.com/einvoicing-compliance-france/",
+    "detected_at": "2026-12-21T13:42:27.022136+00:00"
+  },
+  {
+    "country": "Poland",
+    "name_it": "Polonia",
+    "previous_last_update": "21 dicembre 2026",
+    "new_last_update": "20 ottobre 2026",
+    "url": "https://www.theinvoicinghub.com/einvoicing-compliance-poland/",
+    "detected_at": "2026-12-21T13:42:58.823105+00:00"
+  },
+  {
+    "country": "Belgium",
+    "name_it": "Belgio",
+    "previous_last_update": "21 dicembre 2026",
+    "new_last_update": "11 dicembre 2026",
+    "url": "https://www.theinvoicinghub.com/einvoicing-compliance-belgium/",
+    "detected_at": "2026-12-21T13:43:54.853885+00:00"
   }
 ]
