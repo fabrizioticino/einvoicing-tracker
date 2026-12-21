@@ -1,5 +1,5 @@
 {
-  "date": "28 ottobre 2026",
+  "date": "21 dicembre 2026",
   "cover": {
     "kicker": "PLANNING NORMATIVO",
     "title": "Fatturazione elettronica, e-reporting e SAF-T",
@@ -23,7 +23,7 @@
     "title": "Planning generale 2026-2030",
     "start": "2026-01",
     "end": "2030-12",
-    "today": "2026-10",
+    "today": "2026-12",
     "rows": [
       { "c": "Belgio", "e": [["2026-01","B","C"],["2028-01","R","C"]] },
       { "c": "Croazia", "e": [["2026-01","B","C"],["2026-01","R","C"],["2027-01","B","C"]] },
