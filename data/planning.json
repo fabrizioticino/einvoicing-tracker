@@ -35,7 +35,7 @@
       { "c": "Francia", "e": [["2026-09","B","C"],["2026-09","R","C"],["2027-09","B","C"],["2027-09","R","C"]] },
       { "c": "Malesia", "e": [["2026-09","B","C"]] },
       { "c": "Emirati Arabi Uniti", "e": [["2026-10","B","C"],["2027-01","B","C"],["2027-07","B","C"],["2027-10","B","C"]] },
-      { "c": "Filippine", "e": [["2026-12","B","C"],["2026-12","R","C"]] },
+      { "c": "Filippine", "e": [["2027-04","B","C"],["2027-04","R","C"]] },
       { "c": "Germania", "e": [["2027-01","B","C"],["2028-01","B","C"]] },
       { "c": "Slovacchia", "e": [["2027-01","B","C"]] },
       { "c": "Norvegia", "e": [["2027-01","B","C"],["2030-01","B","C"]] },
@@ -69,8 +69,7 @@
         ["1 set 2026","Francia","E-fattura + e-reporting","Ricezione per tutte; emissione per grandi imprese ed ETI","Confermato"],
         ["1 set 2026","Malesia","E-fattura","Soglia di esenzione alzata a 3 mln MYR","Confermato"],
         ["30 ott 2026","Emirati","E-fattura B2B","Nomina del provider accreditato (ricavi ≥ 50 mln AED)","Confermato"],
-        ["2 nov 2026","Grecia","E-fattura B2B","Fase 2: tutte le altre imprese, transizione al 31 gen 2027","Confermato"],
-        ["31 dic 2026","Filippine","E-fattura + e-reporting","Scadenza EIS per i contribuenti designati","Confermato"]
+        ["2 nov 2026","Grecia","E-fattura B2B","Fase 2: tutte le altre imprese, transizione al 31 gen 2027","Confermato"]
       ]
     },
     {
@@ -93,6 +92,7 @@
       "title": "2027 (aprile-dicembre): Golfo, Francia e Spagna",
       "rows": [
         ["1 apr 2027","Oman","E-fattura B2B","Fase 1: forniture annue > 5 mln OMR","Confermato"],
+        ["30 apr 2027","Filippine","E-fattura + e-reporting","Scadenza EIS per i contribuenti designati (rinviata dal 31/12/2026)","Confermato"],
         ["1 lug 2027","Emirati","E-fattura + e-reporting","Tutte le altre imprese","Confermato"],
         ["1 lug 2027","Ungheria","Dichiarazioni digitali","eÁFA obbligatorio per i maggiori contribuenti (legge LXXX/2026)","Confermato"],
         ["1 set 2027","Francia","E-fattura + e-reporting","Emissione per PMI e microimprese","Confermato"],
