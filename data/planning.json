@@ -1,5 +1,5 @@
 {
-  "date": "21 dicembre 2026",
+  "date": "23 dicembre 2026",
   "cover": {
     "kicker": "PLANNING NORMATIVO",
     "title": "Fatturazione elettronica, e-reporting e SAF-T",
@@ -92,7 +92,7 @@
       "title": "2027 (aprile-dicembre): Golfo, Francia e Spagna",
       "rows": [
         ["1 apr 2027","Oman","E-fattura B2B","Fase 1: forniture annue > 5 mln OMR","Confermato"],
-        ["30 apr 2027","Filippine","E-fattura + e-reporting","Scadenza EIS per i contribuenti designati (rinviata dal 31/12/2026)","Confermato"],
+        ["30 apr 2027","Filippine","E-fattura + e-reporting","Scadenza EIS per i contribuenti designati (RMC 123-2026, rinviata dal 31/12/2026)","Confermato"],
         ["1 lug 2027","Emirati","E-fattura + e-reporting","Tutte le altre imprese","Confermato"],
         ["1 lug 2027","Ungheria","Dichiarazioni digitali","eÁFA obbligatorio per i maggiori contribuenti (legge LXXX/2026)","Confermato"],
         ["1 set 2027","Francia","E-fattura + e-reporting","Emissione per PMI e microimprese","Confermato"],
@@ -115,7 +115,7 @@
         ["1 lug 2028","Lussemburgo","E-fattura B2B","Emissione per grandi e medie imprese","Bozza"],
         ["metà 2028","Danimarca","E-fattura","Avvio della specifica Peppol unica","Pianificato"],
         ["6 ott 2028","Spagna","E-fattura B2B","Tutte le altre imprese e i professionisti","Confermato"],
-        ["6 ott 2028","Spagna","E-reporting","VERI*FACTU per tutti gli obbligati (RDL 43/2026, convalida prevista il 22/12)","Confermato"],
+        ["6 ott 2028","Spagna","E-reporting","VERI*FACTU per tutti gli obbligati (RDL 43/2026, convalidato il 22/12/2026)","Confermato"],
         ["1 nov 2028","Irlanda","E-fattura + e-reporting","Fase 1: grandi imprese; ricezione per tutte","Disegno di legge"]
       ]
     },
@@ -163,7 +163,7 @@
     ],
     "right_title": "Proposte, bozze e annunci",
     "right": [
-      "Spagna: VERI*FACTU al 6 ottobre 2028 (RDL 43/2026, in attesa di convalida)",
+      "Spagna: VERI*FACTU al 6 ottobre 2028 (RDL 43/2026, convalidato il 22/12/2026)",
       "Portogallo: PDF al 2028 approvato, in attesa di pubblicazione",
       "Paesi Bassi: legge in consultazione",
       "Lussemburgo, Bulgaria, Irlanda: testi in iter",
